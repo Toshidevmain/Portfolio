@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0d1117;
+  color: #e6edf3;
+}
+
+.navbar {
+  background: rgba(13, 17, 23, 0.85) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.nav-glass {
+  background: rgba(13, 17, 23, 0.85) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  color: #58a6ff !important;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: #c9d1d9 !important;
+  transition: color 0.2s ease;
+  padding: 0.5rem 1rem !important;
+}
+
+.nav-link:hover {
+  color: #58a6ff !important;
+}
+
+.parallax {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0d1117 0%, #161b22 40%, #1f2d3d 70%, #0d1117 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.parallax::before {
+  content: '';
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(88, 166, 255, 0.12) 0%, transparent 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+
+.parallax2 {
+  min-height: 60vh;
+  background: linear-gradient(180deg, #161b22 0%, #0d1117 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.section {
+  padding: 6rem 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+h1.display-4 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: #e6edf3;
+  text-shadow: 0 0 30px rgba(88, 166, 255, 0.3);
+  margin-bottom: 1rem;
+}
+
+.lead {
+  font-size: 1.25rem;
+  color: #8b949e;
+  letter-spacing: 0.5px;
+}
+
+footer {
+  background: #161b22;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  color: #8b949e;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #79c0ff;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 4rem 1rem;
+  }
+}
