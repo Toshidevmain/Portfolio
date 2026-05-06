@@ -1,77 +1,224 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About - Marjhun</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About - Marjhun O. Baylon</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<nav class="navbar navbar-expand-lg navbar-dark fixed-top nav-glass">
-<div class="container">
-<a class="navbar-brand fw-bold" href="index.html">Marjhun</a>
-<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav1"><span class="navbar-toggler-icon"></span></button>
-<div class="collapse navbar-collapse" id="nav1">
-<ul class="navbar-nav ms-auto">
-<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-<li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
-<li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-<li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-</ul>
-</div>
-</div>
-</nav>
 
-<div class="page-hero">
-<div class="container text-center">
-<h1 class="display-4 fw-bold">About Me</h1>
-<p class="lead">Get to know the person behind the code</p>
-</div>
-</div>
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">MOB<span>.</span></a>
+      <button class="navbar-toggler border-0" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-<section class="container section">
-<div class="row align-items-center g-5">
-<div class="col-lg-4 text-center">
-<div class="avatar-circle mx-auto mb-4">MOB</div>
-<h3 class="text-white fw-bold mb-1">Marjhun O. Baylon</h3>
-<p class="text-muted mb-2">BSIS First Year Student</p>
-<span class="skill-tag">Junior Web Developer</span>
-</div>
-<div class="col-lg-8">
-<h2 class="text-white fw-bold mb-3">Hello, I'm Marjhun!</h2>
-<p class="text-secondary mb-3">
-I am a first-year Bachelor of Science in Information Systems (BSIS) student from Northlink Technological College with a passion for web development and technology. I enjoy creating clean, functional, and visually appealing websites.
-</p>
-<p class="text-secondary mb-4">
-As a junior developer, I am constantly learning and expanding my skill set. My goal is to become a full-stack developer and build professional web systems that make a difference.
-</p>
+  <!-- ── PARALLAX 1 — PAGE HEADER ── -->
+  <div class="parallax-header">
+    <div class="container text-center" style="z-index:1; position:relative;">
+      <p class="hero-label">Get to Know Me</p>
+      <h1 class="section-title" style="font-size:clamp(2rem,5vw,3.5rem);">About Me</h1>
+      <div class="accent-line"></div>
+      <p style="color:var(--text-muted); max-width:500px; margin:0 auto;">
+        A passionate BSIS student dedicated to learning web development from the ground up.
+      </p>
+    </div>
+  </div>
 
-<h4 class="text-white fw-semibold mb-3">Skills</h4>
-<div class="d-flex flex-wrap gap-2 mb-4">
-<span class="skill-tag">HTML5</span>
-<span class="skill-tag">CSS3</span>
-<span class="skill-tag">Bootstrap</span>
-<span class="skill-tag">JavaScript</span>
-<span class="skill-tag">Responsive Design</span>
-<span class="skill-tag">Git</span>
-</div>
+  <!-- ── CONTENT — Bio & Skills ── -->
+  <section class="content-section">
+    <div class="container">
+      <div class="row align-items-start g-5">
 
-<h4 class="text-white fw-semibold mb-3">Education</h4>
-<div class="edu-card">
-<p class="text-white fw-semibold mb-1">Bachelor of Science in Information Systems</p>
-<p class="text-muted mb-1">Northlink Technological College</p>
-<p class="text-muted mb-0">First Year &mdash; In Progress</p>
-</div>
-</div>
-</div>
-</section>
+        <!-- Left: Avatar + Quick Info -->
+        <div class="col-lg-4 text-center">
+          <div class="about-avatar">MOB</div>
+          <h3 style="color:var(--white); font-weight:700; margin-bottom:0.4rem;">Marjhun O. Baylon</h3>
+          <p style="color:var(--accent); font-size:0.85rem; letter-spacing:2px; text-transform:uppercase; margin-bottom:1.5rem;">Junior Web Developer</p>
 
-<footer>
-<p class="mb-0">&copy; 2024 Marjhun O. Baylon. All rights reserved.</p>
-</footer>
+          <div class="info-card text-start">
+            <p class="info-card-label">Program</p>
+            <p class="info-card-value">BS Information Systems</p>
+          </div>
+          <div class="info-card text-start">
+            <p class="info-card-label">Year Level</p>
+            <p class="info-card-value">First Year</p>
+          </div>
+          <div class="info-card text-start">
+            <p class="info-card-label">School</p>
+            <p class="info-card-value">Northlink Technological College</p>
+          </div>
+          <div class="info-card text-start">
+            <p class="info-card-label">Location</p>
+            <p class="info-card-value">Philippines</p>
+          </div>
+        </div>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Right: Bio + Skills -->
+        <div class="col-lg-8">
+          <p class="hero-label">Personal Introduction</p>
+          <h2 class="section-title mb-2">Hello, I'm Marjhun!</h2>
+          <div class="accent-line left mb-4"></div>
+
+          <p style="color:var(--text-muted); line-height:1.9; font-size:0.97rem; margin-bottom:1rem;">
+            I am a first-year Bachelor of Science in Information Systems (BSIS) student at
+            Northlink Technological College. My journey in technology started with curiosity
+            about how websites work, and that curiosity quickly grew into a genuine passion
+            for web development.
+          </p>
+          <p style="color:var(--text-muted); line-height:1.9; font-size:0.97rem; margin-bottom:1rem;">
+            I specialize in building responsive and visually appealing websites using HTML5,
+            CSS3, and Bootstrap 5. I believe in writing clean, well-structured code and
+            designing interfaces that are both functional and user-friendly.
+          </p>
+          <p style="color:var(--text-muted); line-height:1.9; font-size:0.97rem; margin-bottom:2rem;">
+            My goal is to grow into a full-stack developer and contribute to meaningful
+            web projects that help people and solve real-world problems.
+          </p>
+
+          <!-- Skills Learned -->
+          <p class="hero-label">Skills Learned</p>
+          <h4 style="color:var(--white); font-weight:600; margin-bottom:1rem;">Technologies &amp; Topics</h4>
+          <div class="mb-4">
+            <span class="skill-badge">HTML5</span>
+            <span class="skill-badge">CSS3</span>
+            <span class="skill-badge">Bootstrap 5</span>
+            <span class="skill-badge">Responsive Design</span>
+            <span class="skill-badge">Flexbox</span>
+            <span class="skill-badge">CSS Grid</span>
+            <span class="skill-badge">Parallax Effects</span>
+            <span class="skill-badge">Web Typography</span>
+            <span class="skill-badge">Color Theory</span>
+            <span class="skill-badge">UI Layout</span>
+          </div>
+
+          <!-- Goals -->
+          <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:10px; padding:1.5rem; border-left:4px solid var(--accent);">
+            <p class="hero-label mb-1">My Goal</p>
+            <p style="color:var(--text-muted); margin:0; font-size:0.95rem; line-height:1.8;">
+              To become a full-stack developer who builds professional, scalable web systems
+              and contributes positively to the tech community in the Philippines.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PARALLAX 2 — DIVIDER QUOTE ── -->
+  <div class="parallax-divider">
+    <div class="container" style="z-index:1; position:relative;">
+      <p class="parallax-quote">
+        <span class="q-mark">&ldquo;</span>
+        &nbsp;The beautiful thing about learning is that no one can take it away from you.&nbsp;
+        <span class="q-mark">&rdquo;</span>
+        <br>
+        <small style="color:var(--text-muted); font-size:0.8rem; letter-spacing:2px; font-style:normal;">— B.B. KING</small>
+      </p>
+    </div>
+  </div>
+
+  <!-- ── CONTENT — Education & Courses ── -->
+  <section class="content-section alt">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="hero-label">Academic Background</p>
+        <h2 class="section-title">Education</h2>
+        <div class="accent-line"></div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+          <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:12px; padding:2rem; margin-bottom:1.5rem; position:relative;">
+            <div style="position:absolute; top:2rem; right:2rem; background:var(--accent-dim); border:1px solid rgba(100,255,218,0.3); border-radius:20px; padding:3px 14px; font-size:0.78rem; color:var(--accent); font-weight:700;">CURRENT</div>
+            <p style="color:var(--accent); font-size:0.78rem; letter-spacing:2px; font-weight:700; text-transform:uppercase; margin-bottom:0.5rem;">2024 — Present</p>
+            <h4 style="color:var(--white); font-weight:700; margin-bottom:0.3rem;">Bachelor of Science in Information Systems</h4>
+            <p style="color:var(--text-muted); margin-bottom:1rem;">Northlink Technological College</p>
+            <p style="color:var(--text-muted); font-size:0.9rem; line-height:1.7; margin:0;">
+              Studying core IT concepts including web development, database management,
+              systems analysis, and programming fundamentals. Currently completing
+              the Web Development subject using HTML, CSS, and Bootstrap.
+            </p>
+          </div>
+
+          <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:12px; padding:2rem;">
+            <p style="color:var(--accent); font-size:0.78rem; letter-spacing:2px; font-weight:700; text-transform:uppercase; margin-bottom:0.5rem;">Web Development Course Highlights</p>
+            <div class="row g-3 mt-1">
+              <div class="col-sm-6">
+                <div style="display:flex; gap:0.7rem; align-items:start;">
+                  <span style="color:var(--accent); font-size:1rem; margin-top:2px;">&#10003;</span>
+                  <span style="color:var(--text-muted); font-size:0.9rem;">HTML5 document structure &amp; semantic elements</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div style="display:flex; gap:0.7rem; align-items:start;">
+                  <span style="color:var(--accent); font-size:1rem; margin-top:2px;">&#10003;</span>
+                  <span style="color:var(--text-muted); font-size:0.9rem;">CSS3 styling, animations, and parallax effects</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div style="display:flex; gap:0.7rem; align-items:start;">
+                  <span style="color:var(--accent); font-size:1rem; margin-top:2px;">&#10003;</span>
+                  <span style="color:var(--text-muted); font-size:0.9rem;">Bootstrap 5 grid system &amp; components</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div style="display:flex; gap:0.7rem; align-items:start;">
+                  <span style="color:var(--accent); font-size:1rem; margin-top:2px;">&#10003;</span>
+                  <span style="color:var(--text-muted); font-size:0.9rem;">Responsive design &amp; mobile-first development</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div style="display:flex; gap:0.7rem; align-items:start;">
+                  <span style="color:var(--accent); font-size:1rem; margin-top:2px;">&#10003;</span>
+                  <span style="color:var(--text-muted); font-size:0.9rem;">Multi-page website structure &amp; navigation</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div style="display:flex; gap:0.7rem; align-items:start;">
+                  <span style="color:var(--accent); font-size:1rem; margin-top:2px;">&#10003;</span>
+                  <span style="color:var(--text-muted); font-size:0.9rem;">Form design, UI layouts &amp; color contrast</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="container">
+      <span class="footer-brand">MOB.</span>
+      <div class="footer-links mb-2">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="mb-0">&copy; 2024 Marjhun O. Baylon. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

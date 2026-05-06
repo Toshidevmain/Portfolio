@@ -1,113 +1,247 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact - Marjhun</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - Marjhun O. Baylon</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<nav class="navbar navbar-expand-lg navbar-dark fixed-top nav-glass">
-<div class="container">
-<a class="navbar-brand fw-bold" href="index.html">Marjhun</a>
-<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav1"><span class="navbar-toggler-icon"></span></button>
-<div class="collapse navbar-collapse" id="nav1">
-<ul class="navbar-nav ms-auto">
-<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-<li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-<li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-<li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
-</ul>
-</div>
-</div>
-</nav>
 
-<div class="page-hero">
-<div class="container text-center">
-<h1 class="display-4 fw-bold">Contact Me</h1>
-<p class="lead">Let's connect and work together</p>
-</div>
-</div>
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">MOB<span>.</span></a>
+      <button class="navbar-toggler border-0" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-<section class="container section">
-<div class="row justify-content-center g-5">
+  <!-- ── PARALLAX 1 — PAGE HEADER ── -->
+  <div class="parallax-header">
+    <div class="container text-center" style="z-index:1; position:relative;">
+      <p class="hero-label">Let's Connect</p>
+      <h1 class="section-title" style="font-size:clamp(2rem,5vw,3.5rem);">Contact Me</h1>
+      <div class="accent-line"></div>
+      <p style="color:var(--text-muted); max-width:500px; margin:0 auto;">
+        Have questions, feedback, or want to collaborate? I'd love to hear from you.
+      </p>
+    </div>
+  </div>
 
-<div class="col-lg-4">
-<h3 class="text-white fw-bold mb-4">Get In Touch</h3>
-<p class="text-secondary mb-4">Feel free to reach out whether it's for collaboration, questions, or just to say hi. I'll do my best to get back to you.</p>
+  <!-- ── CONTENT — Contact Info + Form ── -->
+  <section class="content-section">
+    <div class="container">
+      <div class="row g-5 align-items-start">
 
-<div class="contact-info-item">
-<div class="contact-icon">📧</div>
-<div>
-<p class="text-white fw-semibold mb-0">Email</p>
-<p class="text-muted mb-0">marjhun@example.com</p>
-</div>
-</div>
+        <!-- Left: Info Panel -->
+        <div class="col-lg-5">
+          <p class="hero-label">Reach Out</p>
+          <h2 class="section-title mb-2">Get In Touch</h2>
+          <div class="accent-line left mb-4"></div>
+          <p style="color:var(--text-muted); line-height:1.9; font-size:0.95rem; margin-bottom:2rem;">
+            Whether it's for academic collaboration, feedback on my work, or just
+            a friendly conversation about web development — feel free to reach out.
+            I'll do my best to respond promptly.
+          </p>
 
-<div class="contact-info-item">
-<div class="contact-icon">🏫</div>
-<div>
-<p class="text-white fw-semibold mb-0">School</p>
-<p class="text-muted mb-0">Northlink Technological College</p>
-</div>
-</div>
+          <!-- Name -->
+          <div class="contact-info-card">
+            <div class="contact-info-icon">👤</div>
+            <div>
+              <p class="contact-info-label">Full Name</p>
+              <p class="contact-info-value">Marjhun O. Baylon</p>
+            </div>
+          </div>
 
-<div class="contact-info-item">
-<div class="contact-icon">📍</div>
-<div>
-<p class="text-white fw-semibold mb-0">Location</p>
-<p class="text-muted mb-0">Philippines</p>
-</div>
-</div>
-</div>
+          <!-- Email -->
+          <div class="contact-info-card">
+            <div class="contact-info-icon">📧</div>
+            <div>
+              <p class="contact-info-label">Email Address</p>
+              <p class="contact-info-value">marjhun.baylon@email.com</p>
+            </div>
+          </div>
 
-<div class="col-lg-6">
-<div class="contact-form-card">
-<h4 class="text-white fw-bold mb-4">Send a Message</h4>
-<form id="contactForm" onsubmit="handleSubmit(event)">
-<div class="mb-3">
-<label class="form-label text-secondary">Full Name</label>
-<input type="text" class="form-control form-control-dark" placeholder="Your full name" required>
-</div>
-<div class="mb-3">
-<label class="form-label text-secondary">Email Address</label>
-<input type="email" class="form-control form-control-dark" placeholder="your@email.com" required>
-</div>
-<div class="mb-3">
-<label class="form-label text-secondary">Subject</label>
-<input type="text" class="form-control form-control-dark" placeholder="What is this about?" required>
-</div>
-<div class="mb-4">
-<label class="form-label text-secondary">Message</label>
-<textarea class="form-control form-control-dark" rows="5" placeholder="Write your message here..." required></textarea>
-</div>
-<button type="submit" class="btn btn-primary-custom w-100">Send Message</button>
-</form>
-<div id="successMsg" class="success-msg mt-3 d-none">
-<p class="mb-0">✅ Thank you! Your message has been sent.</p>
-</div>
-</div>
-</div>
+          <!-- School -->
+          <div class="contact-info-card">
+            <div class="contact-info-icon">🏫</div>
+            <div>
+              <p class="contact-info-label">School</p>
+              <p class="contact-info-value">Northlink Technological College</p>
+            </div>
+          </div>
 
-</div>
-</section>
+          <!-- Program -->
+          <div class="contact-info-card">
+            <div class="contact-info-icon">📚</div>
+            <div>
+              <p class="contact-info-label">Program</p>
+              <p class="contact-info-value">BS Information Systems — 1st Year</p>
+            </div>
+          </div>
 
-<footer>
-<p class="mb-0">&copy; 2024 Marjhun O. Baylon. All rights reserved.</p>
-</footer>
+          <!-- Location -->
+          <div class="contact-info-card">
+            <div class="contact-info-icon">📍</div>
+            <div>
+              <p class="contact-info-label">Location</p>
+              <p class="contact-info-value">Philippines</p>
+            </div>
+          </div>
+        </div>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-<script>
-function handleSubmit(e) {
-  e.preventDefault();
-  document.getElementById('contactForm').reset();
-  document.getElementById('successMsg').classList.remove('d-none');
-  setTimeout(() => {
-    document.getElementById('successMsg').classList.add('d-none');
-  }, 4000);
-}
-</script>
+        <!-- Right: Contact Form -->
+        <div class="col-lg-7">
+          <div class="contact-form-wrap">
+            <p class="hero-label">Send a Message</p>
+            <h3 style="color:var(--white); font-weight:700; margin-bottom:0.5rem;">Drop Me a Line</h3>
+            <div class="accent-line left mb-4"></div>
+
+            <form id="contactForm" onsubmit="handleSubmit(event)" novalidate>
+
+              <div class="row g-3 mb-3">
+                <div class="col-sm-6">
+                  <label class="form-label">Full Name</label>
+                  <input type="text" class="form-control"
+                         placeholder="Your full name" required>
+                </div>
+                <div class="col-sm-6">
+                  <label class="form-label">Email Address</label>
+                  <input type="email" class="form-control"
+                         placeholder="your@email.com" required>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Subject</label>
+                <input type="text" class="form-control"
+                       placeholder="What is this about?" required>
+              </div>
+
+              <div class="mb-4">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="6"
+                          placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-accent-fill w-100" style="font-size:1rem; padding:0.85rem;">
+                Send Message
+              </button>
+
+            </form>
+
+            <div id="successMsg" class="success-alert mt-3 d-none">
+              ✅ &nbsp;Thank you! Your message has been received. I'll get back to you soon.
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PARALLAX 2 — DIVIDER ── -->
+  <div class="parallax-divider">
+    <div class="container" style="z-index:1; position:relative;">
+      <p class="parallax-quote">
+        <span class="q-mark">&ldquo;</span>
+        &nbsp;Alone we can do so little; together we can do so much.&nbsp;
+        <span class="q-mark">&rdquo;</span>
+        <br>
+        <small style="color:var(--text-muted); font-size:0.8rem; letter-spacing:2px; font-style:normal;">— HELEN KELLER</small>
+      </p>
+    </div>
+  </div>
+
+  <!-- ── CONTENT — FAQ / Note ── -->
+  <section class="content-section alt">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+          <p class="hero-label">Good to Know</p>
+          <h2 class="section-title mb-3">Before You Reach Out</h2>
+          <div class="accent-line"></div>
+          <div class="row g-4 mt-2 text-start">
+            <div class="col-sm-6">
+              <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:10px; padding:1.5rem; height:100%;">
+                <h6 style="color:var(--accent); font-weight:700; margin-bottom:0.5rem;">&#128203; Academic Inquiries</h6>
+                <p style="color:var(--text-muted); font-size:0.88rem; margin:0; line-height:1.7;">
+                  Questions about my portfolio project, code structure, or
+                  layout design are welcome. I'm happy to explain my choices.
+                </p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:10px; padding:1.5rem; height:100%;">
+                <h6 style="color:var(--accent); font-weight:700; margin-bottom:0.5rem;">&#128101; Collaboration</h6>
+                <p style="color:var(--text-muted); font-size:0.88rem; margin:0; line-height:1.7;">
+                  Interested in working on a class project together or sharing
+                  learning resources? Feel free to connect!
+                </p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:10px; padding:1.5rem; height:100%;">
+                <h6 style="color:var(--accent); font-weight:700; margin-bottom:0.5rem;">&#128161; Feedback</h6>
+                <p style="color:var(--text-muted); font-size:0.88rem; margin:0; line-height:1.7;">
+                  Constructive feedback on my design or code is always
+                  appreciated. It helps me grow as a developer.
+                </p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:10px; padding:1.5rem; height:100%;">
+                <h6 style="color:var(--accent); font-weight:700; margin-bottom:0.5rem;">&#9203; Response Time</h6>
+                <p style="color:var(--text-muted); font-size:0.88rem; margin:0; line-height:1.7;">
+                  I typically respond within 1–2 days. This contact form
+                  is a UI demo — email is the best way to reach me.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="container">
+      <span class="footer-brand">MOB.</span>
+      <div class="footer-links mb-2">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="mb-0">&copy; 2024 Marjhun O. Baylon. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('contactForm').reset();
+      var msg = document.getElementById('successMsg');
+      msg.classList.remove('d-none');
+      setTimeout(function() { msg.classList.add('d-none'); }, 5000);
+    }
+  </script>
 </body>
 </html>

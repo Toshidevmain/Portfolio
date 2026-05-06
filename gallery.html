@@ -1,118 +1,225 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gallery - Marjhun</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery - Marjhun O. Baylon</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<nav class="navbar navbar-expand-lg navbar-dark fixed-top nav-glass">
-<div class="container">
-<a class="navbar-brand fw-bold" href="index.html">Marjhun</a>
-<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav1"><span class="navbar-toggler-icon"></span></button>
-<div class="collapse navbar-collapse" id="nav1">
-<ul class="navbar-nav ms-auto">
-<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-<li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
-<li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-</ul>
-</div>
-</div>
-</nav>
 
-<div class="page-hero">
-<div class="container text-center">
-<h1 class="display-4 fw-bold">Gallery</h1>
-<p class="lead">A collection of my work and creative moments</p>
-</div>
-</div>
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">MOB<span>.</span></a>
+      <button class="navbar-toggler border-0" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-<section class="container section">
-<div class="row g-4">
+  <!-- ── PARALLAX 1 — PAGE HEADER ── -->
+  <div class="parallax-header">
+    <div class="container text-center" style="z-index:1; position:relative;">
+      <p class="hero-label">Personal Memories</p>
+      <h1 class="section-title" style="font-size:clamp(2rem,5vw,3.5rem);">My Gallery</h1>
+      <div class="accent-line"></div>
+      <p style="color:var(--text-muted); max-width:520px; margin:0 auto;">
+        A collection of personal photos from 2019 and earlier — moments that shaped who I am today.
+      </p>
+    </div>
+  </div>
 
-<div class="col-sm-6 col-lg-4">
-<div class="gallery-card">
-<div class="gallery-placeholder">
-<span class="gallery-icon">🌐</span>
-</div>
-<div class="gallery-body">
-<h5 class="text-white mb-1">Portfolio Website</h5>
-<p class="text-muted small mb-0">Personal portfolio built with HTML, CSS &amp; Bootstrap</p>
-</div>
-</div>
-</div>
+  <!-- ── CONTENT — Photo Grid ── -->
+  <section class="content-section">
+    <div class="container">
 
-<div class="col-sm-6 col-lg-4">
-<div class="gallery-card">
-<div class="gallery-placeholder">
-<span class="gallery-icon">📐</span>
-</div>
-<div class="gallery-body">
-<h5 class="text-white mb-1">Responsive Layout</h5>
-<p class="text-muted small mb-0">Experimenting with CSS Grid and Flexbox layouts</p>
-</div>
-</div>
-</div>
+      <div class="text-center mb-4">
+        <div class="gallery-note d-inline-block">
+          📸 &nbsp;Replace the placeholder slots below with your own personal photos (2019 or earlier) saved in the <strong>images/</strong> folder.
+        </div>
+      </div>
 
-<div class="col-sm-6 col-lg-4">
-<div class="gallery-card">
-<div class="gallery-placeholder">
-<span class="gallery-icon">🎨</span>
-</div>
-<div class="gallery-body">
-<h5 class="text-white mb-1">Dark Theme UI</h5>
-<p class="text-muted small mb-0">Custom dark themed user interface design</p>
-</div>
-</div>
-</div>
+      <!-- 9-photo Bootstrap Grid -->
+      <div class="row g-4">
 
-<div class="col-sm-6 col-lg-4">
-<div class="gallery-card">
-<div class="gallery-placeholder">
-<span class="gallery-icon">📱</span>
-</div>
-<div class="gallery-body">
-<h5 class="text-white mb-1">Mobile First Design</h5>
-<p class="text-muted small mb-0">Building for mobile users first, then scaling up</p>
-</div>
-</div>
-</div>
+        <!-- Photo 1 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="photo-wrapper">
+            <!-- Replace src with your photo: <img src="images/photo1.jpg" alt="Photo 1"> -->
+            <div class="photo-placeholder">
+              <span class="ph-icon">📷</span>
+              <span class="ph-num">PHOTO 01</span>
+              <span>Place your personal photo here<br><small>images/photo1.jpg</small></span>
+            </div>
+          </div>
+        </div>
 
-<div class="col-sm-6 col-lg-4">
-<div class="gallery-card">
-<div class="gallery-placeholder">
-<span class="gallery-icon">⚡</span>
-</div>
-<div class="gallery-body">
-<h5 class="text-white mb-1">JavaScript Basics</h5>
-<p class="text-muted small mb-0">DOM manipulation and event handling exercises</p>
-</div>
-</div>
-</div>
+        <!-- Photo 2 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="photo-wrapper">
+            <div class="photo-placeholder">
+              <span class="ph-icon">📷</span>
+              <span class="ph-num">PHOTO 02</span>
+              <span>Place your personal photo here<br><small>images/photo2.jpg</small></span>
+            </div>
+          </div>
+        </div>
 
-<div class="col-sm-6 col-lg-4">
-<div class="gallery-card">
-<div class="gallery-placeholder">
-<span class="gallery-icon">🧩</span>
-</div>
-<div class="gallery-body">
-<h5 class="text-white mb-1">Bootstrap Components</h5>
-<p class="text-muted small mb-0">Exploring Bootstrap modals, cards, and navbars</p>
-</div>
-</div>
-</div>
+        <!-- Photo 3 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="photo-wrapper">
+            <div class="photo-placeholder">
+              <span class="ph-icon">📷</span>
+              <span class="ph-num">PHOTO 03</span>
+              <span>Place your personal photo here<br><small>images/photo3.jpg</small></span>
+            </div>
+          </div>
+        </div>
 
-</div>
-</section>
+        <!-- Photo 4 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="photo-wrapper">
+            <div class="photo-placeholder">
+              <span class="ph-icon">📷</span>
+              <span class="ph-num">PHOTO 04</span>
+              <span>Place your personal photo here<br><small>images/photo4.jpg</small></span>
+            </div>
+          </div>
+        </div>
 
-<footer>
-<p class="mb-0">&copy; 2024 Marjhun O. Baylon. All rights reserved.</p>
-</footer>
+        <!-- Photo 5 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="photo-wrapper">
+            <div class="photo-placeholder">
+              <span class="ph-icon">📷</span>
+              <span class="ph-num">PHOTO 05</span>
+              <span>Place your personal photo here<br><small>images/photo5.jpg</small></span>
+            </div>
+          </div>
+        </div>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Photo 6 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="photo-wrapper">
+            <div class="photo-placeholder">
+              <span class="ph-icon">📷</span>
+              <span class="ph-num">PHOTO 06</span>
+              <span>Place your personal photo here<br><small>images/photo6.jpg</small></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 7 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="photo-wrapper">
+            <div class="photo-placeholder">
+              <span class="ph-icon">📷</span>
+              <span class="ph-num">PHOTO 07</span>
+              <span>Place your personal photo here<br><small>images/photo7.jpg</small></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 8 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="photo-wrapper">
+            <div class="photo-placeholder">
+              <span class="ph-icon">📷</span>
+              <span class="ph-num">PHOTO 08</span>
+              <span>Place your personal photo here<br><small>images/photo8.jpg</small></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 9 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="photo-wrapper">
+            <div class="photo-placeholder">
+              <span class="ph-icon">📷</span>
+              <span class="ph-num">PHOTO 09</span>
+              <span>Place your personal photo here<br><small>images/photo9.jpg</small></span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end row -->
+
+      <!-- How to add photos guide -->
+      <div class="row justify-content-center mt-5">
+        <div class="col-lg-8">
+          <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:12px; padding:2rem;">
+            <h5 style="color:var(--white); font-weight:700; margin-bottom:1rem;">How to Add Your Photos</h5>
+            <ol style="color:var(--text-muted); font-size:0.9rem; line-height:2; padding-left:1.2rem;">
+              <li>Save your personal photos (JPG or PNG) inside the <code style="color:var(--accent);">images/</code> folder.</li>
+              <li>Name them: <code style="color:var(--accent);">photo1.jpg</code>, <code style="color:var(--accent);">photo2.jpg</code>, and so on.</li>
+              <li>In gallery.html, replace each placeholder <code style="color:var(--accent);">&lt;div class="photo-placeholder"&gt;</code> with:<br>
+                <code style="color:var(--accent);">&lt;img src="images/photo1.jpg" alt="Description"&gt;</code>
+              </li>
+              <li>Photos must be from <strong style="color:var(--white);">2019 or earlier</strong> per the project guidelines.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── PARALLAX 2 — DIVIDER ── -->
+  <div class="parallax-divider">
+    <div class="container" style="z-index:1; position:relative;">
+      <p class="parallax-quote">
+        <span class="q-mark">&ldquo;</span>
+        &nbsp;Every picture tells a story. These are mine.&nbsp;
+        <span class="q-mark">&rdquo;</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- ── CONTENT — Gallery Caption Section ── -->
+  <section class="content-section alt">
+    <div class="container text-center">
+      <p class="hero-label">About This Gallery</p>
+      <h2 class="section-title mb-3">Early Life Memories</h2>
+      <div class="accent-line"></div>
+      <p style="color:var(--text-muted); max-width:650px; margin:0 auto; line-height:1.9; font-size:0.96rem;">
+        This gallery contains nine personal photographs from 2019 and earlier.
+        These images represent meaningful moments from my early life — family memories,
+        school events, and everyday moments that have helped shape who I am as a person
+        and as a student.
+      </p>
+      <div class="mt-4">
+        <a href="about.html" class="btn-accent">Read My Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="container">
+      <span class="footer-brand">MOB.</span>
+      <div class="footer-links mb-2">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="mb-0">&copy; 2024 Marjhun O. Baylon. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
