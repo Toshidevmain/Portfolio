@@ -1,216 +1,698 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About - Marjhun O. Baylon</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About - Catherine B. Dilidili</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+
+  <style>
+
+    :root{
+      --bg:#fff4f8;
+      --card:#ffffff;
+      --pink:#ff4fa3;
+      --pink-soft:#ffd7ea;
+      --dark:#4d2d3c;
+      --text:#735766;
+      --shadow:0 15px 40px rgba(255,79,163,0.14);
+    }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:var(--bg);
+      color:var(--dark);
+      overflow-x:hidden;
+    }
+
+    .navbar{
+      background:rgba(255,255,255,0.75);
+      backdrop-filter:blur(15px);
+      padding:18px 0;
+      box-shadow:0 5px 20px rgba(0,0,0,0.04);
+    }
+
+    .navbar-brand{
+      color:var(--pink);
+      font-size:1.7rem;
+      font-weight:800;
+    }
+
+    .nav-link{
+      color:var(--dark);
+      font-weight:500;
+      margin-left:18px;
+      position:relative;
+      transition:.3s;
+    }
+
+    .nav-link::after{
+      content:'';
+      position:absolute;
+      left:0;
+      bottom:-5px;
+      width:0%;
+      height:2px;
+      background:var(--pink);
+      transition:.3s;
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after{
+      width:100%;
+    }
+
+    .nav-link:hover,
+    .nav-link.active{
+      color:var(--pink);
+    }
+
+    .hero{
+      padding-top:140px;
+      padding-bottom:90px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .blur-circle{
+      position:absolute;
+      border-radius:50%;
+      filter:blur(80px);
+      z-index:-1;
+    }
+
+    .circle1{
+      width:300px;
+      height:300px;
+      background:#ffc5e2;
+      top:-50px;
+      left:-80px;
+    }
+
+    .circle2{
+      width:350px;
+      height:350px;
+      background:#ff8fc6;
+      bottom:-120px;
+      right:-100px;
+      opacity:.5;
+    }
+
+    .hero-card{
+      background:rgba(255,255,255,0.7);
+      backdrop-filter:blur(20px);
+      border:1px solid rgba(255,255,255,0.5);
+      border-radius:35px;
+      padding:50px;
+      box-shadow:var(--shadow);
+    }
+
+    .badge-soft{
+      display:inline-block;
+      background:var(--pink-soft);
+      color:var(--pink);
+      padding:10px 22px;
+      border-radius:50px;
+      font-size:.9rem;
+      font-weight:600;
+      margin-bottom:20px;
+    }
+
+    .hero-title{
+      font-size:4rem;
+      font-weight:800;
+      line-height:1.1;
+      margin-bottom:20px;
+    }
+
+    .hero-title span{
+      color:var(--pink);
+    }
+
+    .hero-text{
+      color:var(--text);
+      line-height:1.9;
+      font-size:1.05rem;
+    }
+
+    .hero-image{
+      position:relative;
+      text-align:center;
+    }
+
+    .hero-image img{
+      width:100%;
+      max-width:380px;
+      border-radius:35px;
+      box-shadow:0 25px 40px rgba(255,79,163,0.2);
+      position:relative;
+      z-index:2;
+    }
+
+    .image-bg{
+      position:absolute;
+      width:350px;
+      height:350px;
+      background:linear-gradient(135deg,#ffb6d9,#ff4fa3);
+      border-radius:35px;
+      top:30px;
+      left:50%;
+      transform:translateX(-50%);
+      z-index:1;
+    }
+
+    .section{
+      padding:100px 0;
+    }
+
+    .section-title{
+      font-size:3rem;
+      font-weight:800;
+      margin-bottom:20px;
+    }
+
+    .section-title span{
+      color:var(--pink);
+    }
+
+    .section-text{
+      color:var(--text);
+      line-height:1.9;
+      margin-bottom:20px;
+    }
+
+    .info-grid{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:20px;
+      margin-top:40px;
+    }
+
+    .info-box{
+      background:white;
+      border-radius:25px;
+      padding:25px;
+      box-shadow:var(--shadow);
+      transition:.4s;
+    }
+
+    .info-box:hover{
+      transform:translateY(-8px);
+    }
+
+    .info-icon{
+      width:60px;
+      height:60px;
+      border-radius:18px;
+      background:var(--pink-soft);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:var(--pink);
+      font-size:1.4rem;
+      margin-bottom:15px;
+    }
+
+    .info-title{
+      font-weight:700;
+      margin-bottom:8px;
+    }
+
+    .info-desc{
+      color:var(--text);
+      font-size:.95rem;
+    }
+
+    .skills{
+      background:linear-gradient(135deg,#ffb6d9,#ff4fa3);
+      padding:100px 0;
+      color:white;
+    }
+
+    .skills-card{
+      background:rgba(255,255,255,0.14);
+      backdrop-filter:blur(15px);
+      border-radius:30px;
+      padding:35px;
+      height:100%;
+      border:1px solid rgba(255,255,255,0.2);
+    }
+
+    .skills-title{
+      font-size:1.5rem;
+      font-weight:700;
+      margin-bottom:30px;
+    }
+
+    .skill{
+      margin-bottom:22px;
+    }
+
+    .skill-top{
+      display:flex;
+      justify-content:space-between;
+      margin-bottom:8px;
+    }
+
+    .skill-bar{
+      width:100%;
+      height:10px;
+      border-radius:20px;
+      background:rgba(255,255,255,0.25);
+      overflow:hidden;
+    }
+
+    .skill-fill{
+      height:100%;
+      background:white;
+      border-radius:20px;
+    }
+
+    footer{
+      background:white;
+      padding:50px 0;
+      text-align:center;
+    }
+
+    .footer-brand{
+      color:var(--pink);
+      font-size:1.7rem;
+      font-weight:800;
+      margin-bottom:20px;
+      display:block;
+    }
+
+    .socials{
+      margin-bottom:20px;
+    }
+
+    .socials a{
+      width:48px;
+      height:48px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      border-radius:50%;
+      background:var(--pink-soft);
+      color:var(--pink);
+      text-decoration:none;
+      margin:0 6px;
+      font-size:1.1rem;
+      transition:.3s;
+    }
+
+    .socials a:hover{
+      background:var(--pink);
+      color:white;
+      transform:translateY(-6px);
+    }
+
+    footer p{
+      color:var(--text);
+      margin:0;
+    }
+
+    @media(max-width:991px){
+
+      .hero{
+        text-align:center;
+      }
+
+      .hero-title{
+        font-size:2.8rem;
+      }
+
+      .hero-card{
+        padding:35px 25px;
+      }
+
+      .hero-image{
+        margin-top:50px;
+      }
+
+      .section-title{
+        font-size:2.2rem;
+      }
+
+      .info-grid{
+        grid-template-columns:1fr;
+      }
+
+    }
+
+  </style>
+
 </head>
+
 <body>
 
   <nav class="navbar navbar-expand-lg fixed-top">
     <div class="container">
-      <a class="navbar-brand" href="index.html">MOB<span>.</span></a>
-      <button class="navbar-toggler border-0" type="button"
-              data-bs-toggle="collapse" data-bs-target="#navMenu">
+
+      <a class="navbar-brand" href="#">
+        Catherine
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse" id="navMenu">
+
+      <div class="collapse navbar-collapse" id="menu">
+
         <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active" href="#">About</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Gallery</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Projects</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact</a>
+          </li>
+
         </ul>
+
       </div>
+
     </div>
   </nav>
 
-  <div class="parallax-header">
-    <div class="container text-center" style="z-index:1; position:relative;">
-      <p class="hero-label">Get to Know Me</p>
-      <h1 class="section-title" style="font-size:clamp(2rem,5vw,3.5rem);">About Me</h1>
-      <div class="accent-line"></div>
-      <p style="color:var(--text-muted); max-width:500px; margin:0 auto;">
-        A passionate BSIS student dedicated to learning web development from the ground up.
-      </p>
-    </div>
-  </div>
+  <section class="hero">
 
-  <section class="content-section">
+    <div class="blur-circle circle1"></div>
+    <div class="blur-circle circle2"></div>
+
     <div class="container">
-      <div class="row align-items-start g-5">
 
-        <div class="col-lg-4 text-center">
-          <div class="about-avatar">
-            <img src="images/profile.jpg" alt="Marjhun O. Baylon">
-          </div>
-          <h3 style="color:var(--white); font-weight:700; margin-bottom:0.4rem;">Marjhun O. Baylon</h3>
-          <p style="color:var(--accent); font-size:0.85rem; letter-spacing:2px; text-transform:uppercase; margin-bottom:1.5rem;">Junior Web Developer</p>
+      <div class="row align-items-center g-5">
 
-          <div class="info-card text-start">
-            <p class="info-card-label">Program</p>
-            <p class="info-card-value">BS Information Systems</p>
-          </div>
-          <div class="info-card text-start">
-            <p class="info-card-label">Year Level</p>
-            <p class="info-card-value">First Year</p>
-          </div>
-          <div class="info-card text-start">
-            <p class="info-card-label">School</p>
-            <p class="info-card-value">Northlink Technological College</p>
-          </div>
-          <div class="info-card text-start">
-            <p class="info-card-label">Location</p>
-            <p class="info-card-value">Philippines</p>
-          </div>
-        </div>
+        <div class="col-lg-6">
 
-        <div class="col-lg-8">
-          <p class="hero-label">Personal Introduction</p>
-          <h2 class="section-title mb-2">Hello, I'm Marjhun!</h2>
-          <div class="accent-line left mb-4"></div>
+          <div class="hero-card">
 
-          <p style="color:var(--text-muted); line-height:1.9; font-size:0.97rem; margin-bottom:1rem;">
-            I am a first-year Bachelor of Science in Information Systems (BSIS) student at
-            Northlink Technological College. My journey in technology started with curiosity
-            about how websites work, and that curiosity quickly grew into a genuine passion
-            for web development.
-          </p>
-          <p style="color:var(--text-muted); line-height:1.9; font-size:0.97rem; margin-bottom:1rem;">
-            I specialize in building responsive and visually appealing websites using HTML5,
-            CSS3, and Bootstrap 5. I believe in writing clean, well-structured code and
-            designing interfaces that are both functional and user-friendly.
-          </p>
-          <p style="color:var(--text-muted); line-height:1.9; font-size:0.97rem; margin-bottom:2rem;">
-            My goal is to grow into a full-stack developer and contribute to meaningful
-            web projects that help people and solve real-world problems.
-          </p>
+            <span class="badge-soft">
+              ✨ About Me
+            </span>
 
-          <p class="hero-label">Skills Learned</p>
-          <h4 style="color:var(--white); font-weight:600; margin-bottom:1rem;">Technologies &amp; Topics</h4>
-          <div class="mb-4">
-            <span class="skill-badge">HTML5</span>
-            <span class="skill-badge">CSS3</span>
-            <span class="skill-badge">Bootstrap 5</span>
-            <span class="skill-badge">Responsive Design</span>
-            <span class="skill-badge">Flexbox</span>
-            <span class="skill-badge">CSS Grid</span>
-            <span class="skill-badge">Parallax Effects</span>
-            <span class="skill-badge">Web Typography</span>
-            <span class="skill-badge">Color Theory</span>
-            <span class="skill-badge">UI Layout</span>
-          </div>
+            <h1 class="hero-title">
+              Catherine <br>
+              <span>B. Dilidili</span>
+            </h1>
 
-          <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:10px; padding:1.5rem; border-left:4px solid var(--accent);">
-            <p class="hero-label mb-1">My Goal</p>
-            <p style="color:var(--text-muted); margin:0; font-size:0.95rem; line-height:1.8;">
-              To become a full-stack developer who builds professional, scalable web systems
-              and contributes positively to the tech community in the Philippines.
+            <p class="hero-text">
+              I’m a BSIS first-year student who enjoys designing beautiful,
+              aesthetic, and responsive websites with feminine layouts,
+              smooth interfaces, and modern web creativity.
             </p>
+
+            <p class="hero-text">
+              I love turning ideas into elegant digital experiences using
+              HTML, CSS, and Bootstrap while continuously learning new
+              design trends and web technologies.
+            </p>
+
           </div>
+
         </div>
+
+        <div class="col-lg-6">
+
+          <div class="hero-image">
+
+            <div class="image-bg"></div>
+
+            <img src="images/cath.jpg" alt="Catherine">
+
+          </div>
+
+        </div>
+
       </div>
+
     </div>
+
   </section>
 
-  <div class="parallax-divider">
-    <div class="container" style="z-index:1; position:relative;">
-      <p class="parallax-quote">
-        <span class="q-mark">&ldquo;</span>
-        &nbsp;The beautiful thing about learning is that no one can take it away from you.&nbsp;
-        <span class="q-mark">&rdquo;</span>
-        <br>
-        <small style="color:var(--text-muted); font-size:0.8rem; letter-spacing:2px; font-style:normal;">— B.B. KING</small>
-      </p>
-    </div>
-  </div>
+  <section class="section">
 
-  <section class="content-section alt">
     <div class="container">
-      <div class="text-center mb-5">
-        <p class="hero-label">Academic Background</p>
-        <h2 class="section-title">Education</h2>
-        <div class="accent-line"></div>
-      </div>
-      <div class="row justify-content-center">
-        <div class="col-lg-8">
 
-          <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:12px; padding:2rem; margin-bottom:1.5rem; position:relative;">
-            <div style="position:absolute; top:2rem; right:2rem; background:var(--accent-dim); border:1px solid rgba(100,255,218,0.3); border-radius:20px; padding:3px 14px; font-size:0.78rem; color:var(--accent); font-weight:700;">CURRENT</div>
-            <p style="color:var(--accent); font-size:0.78rem; letter-spacing:2px; font-weight:700; text-transform:uppercase; margin-bottom:0.5rem;">2024 — Present</p>
-            <h4 style="color:var(--white); font-weight:700; margin-bottom:0.3rem;">Bachelor of Science in Information Systems</h4>
-            <p style="color:var(--text-muted); margin-bottom:1rem;">Northlink Technological College</p>
-            <p style="color:var(--text-muted); font-size:0.9rem; line-height:1.7; margin:0;">
-              Studying core IT concepts including web development, database management,
-              systems analysis, and programming fundamentals. Currently completing
-              the Web Development subject using HTML, CSS, and Bootstrap.
-            </p>
+      <div class="text-center mb-5">
+
+        <h2 class="section-title">
+          More About <span>Me</span>
+        </h2>
+
+        <p class="section-text">
+          A quick overview of my interests, goals, and personality.
+        </p>
+
+      </div>
+
+      <div class="info-grid">
+
+        <div class="info-box">
+
+          <div class="info-icon">
+            <i class="bi bi-mortarboard-fill"></i>
           </div>
 
-          <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:12px; padding:2rem;">
-            <p style="color:var(--accent); font-size:0.78rem; letter-spacing:2px; font-weight:700; text-transform:uppercase; margin-bottom:0.5rem;">Web Development Course Highlights</p>
-            <div class="row g-3 mt-1">
-              <div class="col-sm-6">
-                <div style="display:flex; gap:0.7rem; align-items:start;">
-                  <span style="color:var(--accent); font-size:1rem; margin-top:2px;">&#10003;</span>
-                  <span style="color:var(--text-muted); font-size:0.9rem;">HTML5 document structure &amp; semantic elements</span>
-                </div>
+          <h5 class="info-title">
+            Education
+          </h5>
+
+          <p class="info-desc">
+            Currently taking Bachelor of Science in Information Systems
+            at Northlink Technological College.
+          </p>
+
+        </div>
+
+        <div class="info-box">
+
+          <div class="info-icon">
+            <i class="bi bi-palette-fill"></i>
+          </div>
+
+          <h5 class="info-title">
+            Passion
+          </h5>
+
+          <p class="info-desc">
+            I enjoy creating aesthetic interfaces with soft colors,
+            clean layouts, and modern designs.
+          </p>
+
+        </div>
+
+        <div class="info-box">
+
+          <div class="info-icon">
+            <i class="bi bi-code-slash"></i>
+          </div>
+
+          <h5 class="info-title">
+            Web Development
+          </h5>
+
+          <p class="info-desc">
+            I love coding responsive websites and experimenting
+            with interactive UI designs.
+          </p>
+
+        </div>
+
+        <div class="info-box">
+
+          <div class="info-icon">
+            <i class="bi bi-stars"></i>
+          </div>
+
+          <h5 class="info-title">
+            Dream Goal
+          </h5>
+
+          <p class="info-desc">
+            My dream is to become a professional UI/UX Designer
+            and frontend developer in the future.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="skills">
+
+    <div class="container">
+
+      <div class="text-center mb-5">
+
+        <h2 class="section-title text-white">
+          My Skills
+        </h2>
+
+        <p class="hero-text text-white">
+          Skills and technologies I continue improving every day.
+        </p>
+
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-md-6">
+
+          <div class="skills-card">
+
+            <h3 class="skills-title">
+              Technical Skills 💻
+            </h3>
+
+            <div class="skill">
+              <div class="skill-top">
+                <span>HTML5</span>
+                <span>90%</span>
               </div>
-              <div class="col-sm-6">
-                <div style="display:flex; gap:0.7rem; align-items:start;">
-                  <span style="color:var(--accent); font-size:1rem; margin-top:2px;">&#10003;</span>
-                  <span style="color:var(--text-muted); font-size:0.9rem;">CSS3 styling, animations, and parallax effects</span>
-                </div>
-              </div>
-              <div class="col-sm-6">
-                <div style="display:flex; gap:0.7rem; align-items:start;">
-                  <span style="color:var(--accent); font-size:1rem; margin-top:2px;">&#10003;</span>
-                  <span style="color:var(--text-muted); font-size:0.9rem;">Bootstrap 5 grid system &amp; components</span>
-                </div>
-              </div>
-              <div class="col-sm-6">
-                <div style="display:flex; gap:0.7rem; align-items:start;">
-                  <span style="color:var(--accent); font-size:1rem; margin-top:2px;">&#10003;</span>
-                  <span style="color:var(--text-muted); font-size:0.9rem;">Responsive design &amp; mobile-first development</span>
-                </div>
-              </div>
-              <div class="col-sm-6">
-                <div style="display:flex; gap:0.7rem; align-items:start;">
-                  <span style="color:var(--accent); font-size:1rem; margin-top:2px;">&#10003;</span>
-                  <span style="color:var(--text-muted); font-size:0.9rem;">Multi-page website structure &amp; navigation</span>
-                </div>
-              </div>
-              <div class="col-sm-6">
-                <div style="display:flex; gap:0.7rem; align-items:start;">
-                  <span style="color:var(--accent); font-size:1rem; margin-top:2px;">&#10003;</span>
-                  <span style="color:var(--text-muted); font-size:0.9rem;">Form design, UI layouts &amp; color contrast</span>
-                </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width:90%"></div>
               </div>
             </div>
+
+            <div class="skill">
+              <div class="skill-top">
+                <span>CSS3</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width:85%"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-top">
+                <span>Bootstrap</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width:80%"></div>
+              </div>
+            </div>
+
           </div>
 
         </div>
+
+        <div class="col-md-6">
+
+          <div class="skills-card">
+
+            <h3 class="skills-title">
+              Creative Skills 🎨
+            </h3>
+
+            <div class="skill">
+              <div class="skill-top">
+                <span>UI Design</span>
+                <span>88%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width:88%"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-top">
+                <span>Responsive Design</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width:85%"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-top">
+                <span>Color Styling</span>
+                <span>92%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width:92%"></div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
       </div>
+
     </div>
+
   </section>
 
   <footer>
+
     <div class="container">
-      <span class="footer-brand">MOB.</span>
-      <div class="footer-links mb-2">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
+
+      <span class="footer-brand">
+        Catherine
+      </span>
+
+      <div class="socials">
+
+        <a href="#">
+          <i class="bi bi-facebook"></i>
+        </a>
+
+        <a href="#">
+          <i class="bi bi-instagram"></i>
+        </a>
+
+        <a href="#">
+          <i class="bi bi-github"></i>
+        </a>
+
+        <a href="#">
+          <i class="bi bi-linkedin"></i>
+        </a>
+
       </div>
-      <p class="mb-0">&copy; 2024 Marjhun O. Baylon. All rights reserved.</p>
+
+      <p>
+        © 2026 Catherine B. Dilidili • All Rights Reserved 💖
+      </p>
+
     </div>
+
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>

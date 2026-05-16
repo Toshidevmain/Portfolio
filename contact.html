@@ -1,234 +1,466 @@
+```html id="r8m2za"
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact - Marjhun O. Baylon</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Catherine B. Dilidili | Contact</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+
+  <style>
+
+    :root{
+      --bg:#fff0f6;
+      --card:#ffffff;
+      --pink:#ff4fa3;
+      --light-pink:#ffd6e8;
+      --dark:#4b2c39;
+      --text:#6b4b57;
+      --shadow:0 10px 25px rgba(255,79,163,0.18);
+    }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:var(--bg);
+      color:var(--dark);
+      overflow-x:hidden;
+    }
+
+    .navbar{
+      background:white;
+      box-shadow:0 3px 15px rgba(0,0,0,0.05);
+      padding:15px 0;
+    }
+
+    .navbar-brand{
+      font-size:1.5rem;
+      font-weight:700;
+      color:var(--pink);
+    }
+
+    .nav-link{
+      color:var(--dark);
+      font-weight:500;
+      margin-left:15px;
+      transition:0.3s;
+    }
+
+    .nav-link:hover,
+    .nav-link.active{
+      color:var(--pink);
+    }
+
+    .hero{
+      min-height:60vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      background:linear-gradient(135deg,#ffd6e8,#fff0f6);
+      padding-top:100px;
+    }
+
+    .hero-title{
+      font-size:3.5rem;
+      font-weight:800;
+      color:var(--dark);
+    }
+
+    .hero-subtitle{
+      color:var(--text);
+      margin-top:15px;
+      font-size:1.1rem;
+    }
+
+    .section{
+      padding:90px 0;
+    }
+
+    .contact-card{
+      background:white;
+      border-radius:25px;
+      padding:35px;
+      box-shadow:var(--shadow);
+      height:100%;
+    }
+
+    .section-title{
+      font-size:2.4rem;
+      font-weight:700;
+      margin-bottom:15px;
+    }
+
+    .contact-info{
+      display:flex;
+      align-items:center;
+      margin-bottom:30px;
+    }
+
+    .icon-box{
+      width:60px;
+      height:60px;
+      border-radius:50%;
+      background:var(--light-pink);
+      color:var(--pink);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:1.4rem;
+      margin-right:20px;
+    }
+
+    .info-label{
+      color:var(--text);
+      font-size:0.85rem;
+      margin-bottom:3px;
+    }
+
+    .info-value{
+      font-weight:600;
+      color:var(--dark);
+      margin:0;
+    }
+
+    .form-control{
+      border-radius:15px;
+      border:1px solid #f5b4d1;
+      padding:14px;
+      margin-bottom:20px;
+      box-shadow:none;
+    }
+
+    .form-control:focus{
+      border-color:var(--pink);
+      box-shadow:0 0 0 0.15rem rgba(255,79,163,0.15);
+    }
+
+    .btn-pink{
+      background:var(--pink);
+      color:white;
+      padding:14px;
+      border:none;
+      border-radius:50px;
+      width:100%;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn-pink:hover{
+      background:#ff2b8b;
+      transform:translateY(-2px);
+    }
+
+    .thank-section{
+      background:linear-gradient(135deg,#ffb6d9,#ff4fa3);
+      color:white;
+      text-align:center;
+      padding:90px 0;
+    }
+
+    .thank-title{
+      font-size:2.4rem;
+      font-weight:700;
+    }
+
+    .btn-light-pink{
+      background:white;
+      color:var(--pink);
+      padding:12px 28px;
+      border-radius:50px;
+      text-decoration:none;
+      font-weight:600;
+      display:inline-block;
+      margin:10px;
+      transition:0.3s;
+    }
+
+    .btn-light-pink:hover{
+      background:#ffe3f0;
+      transform:translateY(-2px);
+    }
+
+    footer{
+      background:white;
+      padding:40px 0;
+      text-align:center;
+      color:var(--text);
+    }
+
+    .social-link{
+      color:var(--dark);
+      font-size:1.3rem;
+      margin:0 10px;
+      transition:0.3s;
+    }
+
+    .social-link:hover{
+      color:var(--pink);
+    }
+
+    @media(max-width:768px){
+
+      .hero-title{
+        font-size:2.5rem;
+      }
+
+    }
+
+  </style>
+
 </head>
+
 <body>
 
   <nav class="navbar navbar-expand-lg fixed-top">
+
     <div class="container">
-      <a class="navbar-brand" href="index.html">MOB<span>.</span></a>
-      <button class="navbar-toggler border-0" type="button"
-              data-bs-toggle="collapse" data-bs-target="#navMenu">
+
+      <a class="navbar-brand" href="index.html">
+        Catherine.
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse" id="navMenu">
+
+      <div class="collapse navbar-collapse" id="menu">
+
         <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">Gallery</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="projects.html">Projects</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active" href="contact.html">Contact</a>
+          </li>
+
         </ul>
+
       </div>
+
     </div>
+
   </nav>
 
-  <div class="parallax-header">
-    <div class="container text-center" style="z-index:1; position:relative;">
-      <p class="hero-label">Let's Connect</p>
-      <h1 class="section-title" style="font-size:clamp(2rem,5vw,3.5rem);">Contact Me</h1>
-      <div class="accent-line"></div>
-      <p style="color:var(--text-muted); max-width:500px; margin:0 auto;">
-        Have questions, feedback, or want to collaborate? I'd love to hear from you.
-      </p>
-    </div>
-  </div>
+  <section class="hero">
 
-  <section class="content-section">
     <div class="container">
-      <div class="row g-5 align-items-start">
 
-        <div class="col-lg-5">
-          <p class="hero-label">Reach Out</p>
-          <h2 class="section-title mb-2">Get In Touch</h2>
-          <div class="accent-line left mb-4"></div>
-          <p style="color:var(--text-muted); line-height:1.9; font-size:0.95rem; margin-bottom:2rem;">
-            Whether it's for academic collaboration, feedback on my work, or just
-            a friendly conversation about web development — feel free to reach out.
-            I'll do my best to respond promptly.
-          </p>
+      <h1 class="hero-title">
+        Contact Me 💌
+      </h1>
 
-          <div class="contact-info-card">
-            <div class="contact-info-icon">👤</div>
-            <div>
-              <p class="contact-info-label">Full Name</p>
-              <p class="contact-info-value">Marjhun O. Baylon</p>
+      <p class="hero-subtitle">
+        Have questions or want to connect? I'd love to hear from you.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="section">
+
+    <div class="container">
+
+      <div class="row g-5">
+
+        <div class="col-lg-4">
+
+          <div class="contact-card">
+
+            <h2 class="section-title">
+              Get in Touch
+            </h2>
+
+            <p class="mb-5" style="color:var(--text);">
+              Feel free to send me a message, feedback, or collaboration idea anytime.
+            </p>
+
+            <div class="contact-info">
+
+              <div class="icon-box">
+                <i class="bi bi-person-fill"></i>
+              </div>
+
+              <div>
+                <p class="info-label">Full Name</p>
+                <p class="info-value">Catherine B. Dilidili</p>
+              </div>
+
             </div>
+
+            <div class="contact-info">
+
+              <div class="icon-box">
+                <i class="bi bi-envelope-fill"></i>
+              </div>
+
+              <div>
+                <p class="info-label">Email</p>
+                <p class="info-value">catherine@email.com</p>
+              </div>
+
+            </div>
+
+            <div class="contact-info">
+
+              <div class="icon-box">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+
+              <div>
+                <p class="info-label">Location</p>
+                <p class="info-value">Philippines</p>
+              </div>
+
+            </div>
+
+            <div class="contact-info">
+
+              <div class="icon-box">
+                <i class="bi bi-building-fill"></i>
+              </div>
+
+              <div>
+                <p class="info-label">Course</p>
+                <p class="info-value">BSIS First Year</p>
+              </div>
+
+            </div>
+
           </div>
 
-          <div class="contact-info-card">
-            <div class="contact-info-icon">📧</div>
-            <div>
-              <p class="contact-info-label">Email Address</p>
-              <p class="contact-info-value">marjhun.baylon@email.com</p>
-            </div>
-          </div>
-
-          <div class="contact-info-card">
-            <div class="contact-info-icon">🏫</div>
-            <div>
-              <p class="contact-info-label">School</p>
-              <p class="contact-info-value">Northlink Technological College</p>
-            </div>
-          </div>
-
-          <div class="contact-info-card">
-            <div class="contact-info-icon">📚</div>
-            <div>
-              <p class="contact-info-label">Program</p>
-              <p class="contact-info-value">BS Information Systems — 1st Year</p>
-            </div>
-          </div>
-
-          <div class="contact-info-card">
-            <div class="contact-info-icon">📍</div>
-            <div>
-              <p class="contact-info-label">Location</p>
-              <p class="contact-info-value">Philippines</p>
-            </div>
-          </div>
         </div>
 
-        <div class="col-lg-7">
-          <div class="contact-form-wrap">
-            <p class="hero-label">Send a Message</p>
-            <h3 style="color:var(--white); font-weight:700; margin-bottom:0.5rem;">Drop Me a Line</h3>
-            <div class="accent-line left mb-4"></div>
+        <div class="col-lg-8">
 
-            <form id="contactForm" onsubmit="handleSubmit(event)" novalidate>
+          <div class="contact-card">
 
-              <div class="row g-3 mb-3">
-                <div class="col-sm-6">
-                  <label class="form-label">Full Name</label>
-                  <input type="text" class="form-control"
-                         placeholder="Your full name" required>
+            <h3 class="mb-4">
+              Send a Message ✨
+            </h3>
+
+            <form>
+
+              <div class="row">
+
+                <div class="col-md-6">
+                  <input type="text" class="form-control" placeholder="First Name">
                 </div>
-                <div class="col-sm-6">
-                  <label class="form-label">Email Address</label>
-                  <input type="email" class="form-control"
-                         placeholder="your@email.com" required>
+
+                <div class="col-md-6">
+                  <input type="text" class="form-control" placeholder="Last Name">
                 </div>
+
               </div>
 
-              <div class="mb-3">
-                <label class="form-label">Subject</label>
-                <input type="text" class="form-control"
-                       placeholder="What is this about?" required>
-              </div>
+              <input type="email" class="form-control" placeholder="Email Address">
 
-              <div class="mb-4">
-                <label class="form-label">Message</label>
-                <textarea class="form-control" rows="6"
-                          placeholder="Write your message here..." required></textarea>
-              </div>
+              <input type="text" class="form-control" placeholder="Subject">
 
-              <button type="submit" class="btn-accent-fill w-100" style="font-size:1rem; padding:0.85rem;">
+              <textarea class="form-control" rows="6" placeholder="Write your message here..."></textarea>
+
+              <button type="submit" class="btn-pink">
+                <i class="bi bi-send-fill me-2"></i>
                 Send Message
               </button>
 
             </form>
 
-            <div id="successMsg" class="success-alert mt-3 d-none">
-              ✅ &nbsp;Thank you! Your message has been received. I'll get back to you soon.
-            </div>
-
           </div>
+
         </div>
 
       </div>
+
     </div>
+
   </section>
 
-  <div class="parallax-divider">
-    <div class="container" style="z-index:1; position:relative;">
-      <p class="parallax-quote">
-        <span class="q-mark">&ldquo;</span>
-        &nbsp;Alone we can do so little; together we can do so much.&nbsp;
-        <span class="q-mark">&rdquo;</span>
-        <br>
-        <small style="color:var(--text-muted); font-size:0.8rem; letter-spacing:2px; font-style:normal;">— HELEN KELLER</small>
-      </p>
-    </div>
-  </div>
+  <section class="thank-section">
 
-  <section class="content-section alt">
     <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-8 text-center">
-          <p class="hero-label">Good to Know</p>
-          <h2 class="section-title mb-3">Before You Reach Out</h2>
-          <div class="accent-line"></div>
-          <div class="row g-4 mt-2 text-start">
-            <div class="col-sm-6">
-              <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:10px; padding:1.5rem; height:100%;">
-                <h6 style="color:var(--accent); font-weight:700; margin-bottom:0.5rem;">&#128203; Academic Inquiries</h6>
-                <p style="color:var(--text-muted); font-size:0.88rem; margin:0; line-height:1.7;">
-                  Questions about my portfolio project, code structure, or
-                  layout design are welcome. I'm happy to explain my choices.
-                </p>
-              </div>
-            </div>
-            <div class="col-sm-6">
-              <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:10px; padding:1.5rem; height:100%;">
-                <h6 style="color:var(--accent); font-weight:700; margin-bottom:0.5rem;">&#128101; Collaboration</h6>
-                <p style="color:var(--text-muted); font-size:0.88rem; margin:0; line-height:1.7;">
-                  Interested in working on a class project together or sharing
-                  learning resources? Feel free to connect!
-                </p>
-              </div>
-            </div>
-            <div class="col-sm-6">
-              <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:10px; padding:1.5rem; height:100%;">
-                <h6 style="color:var(--accent); font-weight:700; margin-bottom:0.5rem;">&#128161; Feedback</h6>
-                <p style="color:var(--text-muted); font-size:0.88rem; margin:0; line-height:1.7;">
-                  Constructive feedback on my design or code is always
-                  appreciated. It helps me grow as a developer.
-                </p>
-              </div>
-            </div>
-            <div class="col-sm-6">
-              <div style="background:var(--dark-card); border:1px solid var(--dark-border); border-radius:10px; padding:1.5rem; height:100%;">
-                <h6 style="color:var(--accent); font-weight:700; margin-bottom:0.5rem;">&#9203; Response Time</h6>
-                <p style="color:var(--text-muted); font-size:0.88rem; margin:0; line-height:1.7;">
-                  I typically respond within 1–2 days. This contact form
-                  is a UI demo — email is the best way to reach me.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
+
+      <h2 class="thank-title">
+        Thank You for Visiting 💖
+      </h2>
+
+      <p class="mt-3">
+        I hope you enjoyed exploring my portfolio and learning more about my journey.
+      </p>
+
+      <div class="mt-4">
+
+        <a href="index.html" class="btn-light-pink">
+          Back to Home
+        </a>
+
+        <a href="projects.html" class="btn-light-pink">
+          View Projects
+        </a>
+
       </div>
+
     </div>
+
   </section>
 
   <footer>
+
     <div class="container">
-      <span class="footer-brand">MOB.</span>
-      <div class="footer-links mb-2">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
+
+      <h5 class="mb-3">
+        Catherine B. Dilidili
+      </h5>
+
+      <div class="mb-3">
+
+        <a href="#" class="social-link">
+          <i class="bi bi-facebook"></i>
+        </a>
+
+        <a href="#" class="social-link">
+          <i class="bi bi-instagram"></i>
+        </a>
+
+        <a href="#" class="social-link">
+          <i class="bi bi-github"></i>
+        </a>
+
       </div>
-      <p class="mb-0">&copy; 2024 Marjhun O. Baylon. All rights reserved.</p>
+
+      <p>
+        © 2026 Catherine B. Dilidili • All Rights Reserved 💖
+      </p>
+
     </div>
+
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    function handleSubmit(e) {
-      e.preventDefault();
-      document.getElementById('contactForm').reset();
-      var msg = document.getElementById('successMsg');
-      msg.classList.remove('d-none');
-      setTimeout(function() { msg.classList.add('d-none'); }, 5000);
-    }
-  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
+```
